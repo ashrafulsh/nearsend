@@ -77,7 +77,7 @@ a real network the Wi-Fi is the limit, not NearSend.
 You need [Node.js](https://nodejs.org) 22.2 or newer on the machine that hosts it.
 
 ```bash
-git clone https://github.com/Srabon444/nearsend.git
+git clone https://github.com/ashrafulsh/nearsend.git
 cd nearsend
 npm start
 ```
